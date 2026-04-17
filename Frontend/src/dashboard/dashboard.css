@@ -1,0 +1,175 @@
+.dashboard {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 450px;
+  background: #1a1a2e;
+  color: #eee;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ── States ── */
+.dashboard.loading,
+.dashboard.error {
+  text-align: center;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard.error {
+  color: #ff6b6b;
+}
+
+/* ── Header ── */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.dashboard-header h1 {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.live-indicator {
+  font-size: 12px;
+  color: #666;
+}
+
+.live-indicator.connected {
+  color: #4ade80;
+}
+
+/* ── Stats ── */
+.dashboard-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  color: #888;
+  font-size: 13px;
+}
+
+.stat-value {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.stat-value.positive {
+  color: #4ade80;
+}
+
+.stat-value.negative {
+  color: #f87171;
+}
+
+/* ── Activity ── */
+.last-activity,
+.recent-activity {
+  margin-top: 16px;
+  border-top: 1px solid #333;
+  padding-top: 12px;
+}
+
+.activity-header {
+  font-size: 11px;
+  color: #666;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+}
+
+.activity-time {
+  color: #666;
+  font-size: 12px;
+}
+
+.activity-item.closed span:first-child {
+  color: #f87171;
+}
+
+.activity-item.opened span:first-child {
+  color: #60a5fa;
+}
+
+/* ── Retry button ── */
+.retry-btn {
+  background: #4ade80;
+  color: #1a1a2e;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.retry-btn:hover {
+  background: #22c55e;
+}
+
+/* ── Send Open Button ── */
+.send-open-btn {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.send-open-btn:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.send-open-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+.send-close-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.send-close-btn:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+.send-close-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
